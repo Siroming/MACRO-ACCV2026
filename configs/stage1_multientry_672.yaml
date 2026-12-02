@@ -1,0 +1,105 @@
+# Copyright (c) 2026 Yiming Chen (MACRO configuration).
+# Multi-Entry training at 672 resolution.
+backbone: dinov2_vitl14
+img_size: 672
+body_model: smplx
+num_betas: 10
+person_center: head
+pretrained_backbone: 1
+pretrained: null
+resume: null
+use_efficient_attention: 1
+multi_entry_detection: 1
+context_mamba_enable: 0
+part_refine_enable: 0
+part_refine_hand: 0
+batch_size: 12
+num_workers: 8
+learning_rate: 5.0e-05
+warmup_epochs: 5
+grad_clip_norm: 100.0
+max_iter: 65000
+n_iters_per_epoch: 1000
+amp: 1
+lr_scheduler: cosine
+min_learning_rate: 5.0e-07
+seed: 3407
+deterministic: 0
+dist_timeout_min: 120
+ddp_find_unused_parameters: 1
+train_data:
+- BEDLAM
+- AGORA
+train_split:
+- training
+- train
+train_subsample:
+- 1
+- 1
+train_n:
+- -1
+- -1
+train_mix_ratio:
+- 3.0
+- 1.0
+train_mix_seed: 0
+val_data:
+- BEDLAM
+- AGORA
+- EHF
+- THREEDPW
+val_split:
+- validation
+- val
+- test
+- test
+val_n:
+- -1
+- -1
+- -1
+- -1
+val_subsample:
+- 25
+- 10
+- 1
+- 20
+eval_batch_size: 8
+eval_num_workers: 4
+alpha_bce: 10.0
+alpha_offset: 1.0
+alpha_rotmat: 0.1
+alpha_shape: 1.0
+alpha_dist: 1.0
+alpha_transl: 1.0
+alpha_j3d: 100.0
+alpha_v3d: 100.0
+alpha_j2d: 1.0
+alpha_v2d: 1.0
+start_2d_epoch: 3
+ramp_2d_epochs: 3
+save_dir: outputs
+name: stage1_multientry_672
+log_freq: 100
+save_freq: 1
+eval_freq: 1
+nb_max_ckpt: 8
+det_thresh: 0.5
+eval_det_thresh: 0.5
+nms_kernel_size: 3
+agora_selection_metric: nmve
+crops:
+- 0
+flip: 1
+extension: png
+res: null
+brightness: 0.0
+contrast: 0.0
+saturation: 0.0
+hue: 0.0
+cleanup_intermediate_ckpt_on_success: 0
+final_full_eval: 0
+overall_selection_weights:
+- 1.0
+- 1.0
+- 1.0
+- 1.0

@@ -1,0 +1,55 @@
+MACRO Copyright and Third-Party Notices
+======================================
+
+Original MACRO contributions:
+Copyright (c) 2026 Yiming Chen (陈一鸣). All rights reserved.
+These contributions include the author's original code, additions and
+modifications, configurations, and documentation. See LICENSE.txt.
+
+1. Multi-HMR
+
+Source: https://github.com/naver/multi-hmr
+Copyright (C) 2025 NAVER Corporation. All Rights Reserved.
+
+MACRO includes code from Multi-HMR and modifications to that code. Existing
+NAVER copyright notices and per-file license notices are retained.
+The original upstream license and acknowledgement text are preserved
+without modification in:
+
+    licenses/Multi-HMR.txt
+    licenses/Multi-HMR-NOTICE.txt
+
+Paths in the upstream notice refer to the Multi-HMR distribution. In MACRO,
+the corresponding model and block paths are core/model.py and core/blocks/.
+The upstream asset listings describe the upstream distribution.
+
+2. Code acknowledged by Multi-HMR
+
+4D-Humans:
+Source: https://github.com/shubham-goel/4D-Humans
+Referenced revision: a0def798c7eac811a63c8220fcc22d983b39785e
+Copyright (c) 2023 UC Regents, Shubham Goel.
+License: MIT; full text retained in licenses/4D-Humans-MIT.txt.
+The upstream notice identifies transformer and SMPL-head source material
+corresponding to core/blocks/cross_attn_transformer.py and core/model.py.
+
+vit-pytorch:
+Source: https://github.com/lucidrains/vit-pytorch
+Copyright (c) 2020 Phil Wang.
+License: MIT; full text retained in licenses/vit-pytorch-MIT.txt.
+The upstream notice identifies transformer source material corresponding
+to core/blocks/cross_attn_transformer.py.
+
+The separate licenses apply to their respective material. They do not
+replace the Multi-HMR terms governing Multi-HMR-derived code.
+
+3. External dependencies and resources
+
+DINOv2, Mamba, and other installed dependencies retain their own copyrights
+and licenses. SMPL/SMPL-X assets and the BEDLAM, AGORA, CUFFS, EHF, and 3DPW
+datasets are obtained from their providers under the providers' terms.
+External datasets and model assets are not included in this source release.
+
+Copyright in third-party code and resources remains with its respective
+owners. The MACRO copyright statement identifies Yiming Chen's original
+contributions and modifications.

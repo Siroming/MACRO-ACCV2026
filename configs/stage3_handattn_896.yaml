@@ -1,0 +1,121 @@
+# Copyright (c) 2026 Yiming Chen (MACRO configuration).
+# 896-resolution fine-tuning from Stage 2.
+backbone: dinov2_vitl14
+img_size: 896
+body_model: smplx
+num_betas: 10
+person_center: head
+pretrained_backbone: 0
+pretrained: outputs/stage2_handattn_672/checkpoints/stage2_handattn_672_best.pt
+resume: null
+use_efficient_attention: 1
+multi_entry_detection: 1
+context_mamba_enable: 0
+part_refine_enable: 1
+part_refine_hand: 1
+part_refine_hidden_dim: 1024
+part_refine_dropout: 0.0
+part_refine_residual_scale: 0.02
+part_refine_detach_anchor: 1
+part_refine_hand_gate_enable: 1
+part_refine_hand_gate_init_bias: -2.5
+part_refine_hand_attn_window_size: 5
+part_refine_hand_attn_depth: 1
+part_refine_hand_attn_num_heads: 8
+part_refine_hand_attn_hidden_dim: 512
+part_refine_hand_attn_dropout: 0.0
+batch_size: 4
+num_workers: 8
+learning_rate: 3.0e-06
+warmup_epochs: 1
+grad_clip_norm: 100.0
+max_iter: 30000
+n_iters_per_epoch: 1000
+amp: 1
+lr_scheduler: cosine
+min_learning_rate: 5.0e-07
+seed: 3407
+deterministic: 0
+dist_timeout_min: 120
+ddp_find_unused_parameters: 1
+train_data:
+- BEDLAM
+- AGORA
+train_split:
+- training
+- train
+train_subsample:
+- 1
+- 1
+train_n:
+- -1
+- -1
+train_mix_ratio:
+- 3.0
+- 1.0
+train_mix_seed: 0
+val_data:
+- BEDLAM
+- AGORA
+- EHF
+- THREEDPW
+val_split:
+- validation
+- val
+- test
+- test
+val_n:
+- -1
+- -1
+- -1
+- -1
+val_subsample:
+- 25
+- 10
+- 1
+- 20
+eval_batch_size: 8
+eval_num_workers: 4
+alpha_bce: 10.0
+alpha_offset: 1.0
+alpha_rotmat: 0.1
+alpha_shape: 1.0
+alpha_dist: 1.0
+alpha_transl: 1.0
+alpha_j3d: 100.0
+alpha_v3d: 100.0
+alpha_j2d: 1.0
+alpha_v2d: 1.0
+start_2d_epoch: 3
+ramp_2d_epochs: 3
+alpha_part_refine_hand_j2d: 1.0
+alpha_part_refine_delta: 0.02
+alpha_part_refine_hand_gate: 0.003
+part_refine_start_epoch: 1
+part_refine_ramp_epochs: 4
+save_dir: outputs
+name: stage3_handattn_896
+log_freq: 100
+save_freq: 1
+eval_freq: 1
+nb_max_ckpt: 8
+det_thresh: 0.5
+eval_det_thresh: 0.5
+nms_kernel_size: 3
+agora_selection_metric: nmve
+crops:
+- 0
+flip: 1
+extension: png
+res: null
+brightness: 0.0
+contrast: 0.0
+saturation: 0.0
+hue: 0.0
+cleanup_intermediate_ckpt_on_success: 0
+final_full_eval: 0
+overall_selection_weights:
+- 1.0
+- 1.0
+- 1.0
+- 1.0

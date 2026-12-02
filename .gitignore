@@ -1,0 +1,49 @@
+# Python caches and build artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.egg-info/
+build/
+dist/
+
+# Virtual environments and local settings
+.venv/
+venv/
+env/
+.env
+.env.*
+.envrc
+.vscode/
+.idea/
+
+# External assets and runtime outputs
+/data/
+/checkpoints/
+/vendor/
+/outputs/
+/logs/
+*.log
+events.out.tfevents.*
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.pkl
+*.pickle
+*.npy
+*.npz
+
+# Archives and operating-system files
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~

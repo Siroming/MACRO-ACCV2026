@@ -1,0 +1,57 @@
+MACRO Copyright and Licensing
+=============================
+
+Copyright (c) 2026 Yiming Chen (陈一鸣). All rights reserved.
+
+1. Copyright ownership
+
+Yiming Chen is the copyright holder of the original MACRO contributions
+authored by him, including original code, additions and modifications,
+configurations, and documentation. Copyright in third-party material remains
+with its respective owners. The MACRO copyright notice applies to the
+author's contributions and does not replace existing third-party notices.
+
+2. Original MACRO contributions: non-commercial permission
+
+Subject to the third-party terms described in Section 3, Yiming Chen grants
+permission to use, copy, modify, and redistribute his original MACRO
+contributions for non-commercial purposes, provided that this copyright
+notice, this licensing statement, and all applicable third-party copyright,
+license, and disclaimer notices are retained.
+
+Non-commercial use means use that is not primarily directed toward
+commercial advantage or monetary compensation. No commercial rights to
+Yiming Chen's original MACRO contributions are granted by this statement.
+Commercial use of those contributions requires separate written permission
+from Yiming Chen. This permission does not authorize commercial use of
+third-party material.
+
+3. Multi-HMR and other third-party material
+
+This repository contains Multi-HMR code and MACRO modifications to that
+code. Multi-HMR-derived material, including its modifications, remains
+subject to the unchanged Multi-HMR non-commercial license reproduced in:
+
+    licenses/Multi-HMR.txt
+
+The permission in Section 2 applies only to original MACRO material to the
+extent that Yiming Chen can license it independently. It does not replace,
+relax, or relicense the terms governing Multi-HMR-derived material.
+Redistribution of that material must preserve its original copyright
+notices, license, and disclaimers and follow the upstream license's terms.
+
+Third-party license exceptions and acknowledgements are documented in
+NOTICE.txt and the accompanying files in licenses/. Existing per-file
+notices remain applicable. External dependencies, datasets, model assets,
+and checkpoints are subject to their respective providers' terms.
+Permission from Yiming Chen does not replace permission required from
+another rights holder.
+
+4. Disclaimer for original MACRO contributions
+
+Original MACRO contributions are provided "AS IS", without warranties of
+any kind, express or implied, including warranties of merchantability,
+fitness for a particular purpose, and non-infringement. To the extent
+permitted by applicable law, Yiming Chen is not liable for claims, damages,
+or other liability arising from use of those contributions. Third-party
+disclaimers remain applicable to their respective material.

@@ -1,0 +1,8 @@
+# Linux / Python 3.9 / CUDA Toolkit 11.8.
+# Install after requirements.txt and causal-conv1d; see both README files.
+torch==2.0.1
+transformers==4.35.2
+# Triton version used by PyTorch 2.0.1 on Linux.
+triton==2.0.0
+causal-conv1d==1.1.1
+mamba-ssm==1.1.3.post1
